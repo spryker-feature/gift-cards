@@ -9,14 +9,14 @@
         "php": ">=8.2",
         "spryker-shop/cart-code-widget": "^1.7.0",
         "spryker-shop/gift-card-widget": "^1.3.0",
-        "spryker/cart-code": "^1.4.0",
+        "spryker/cart-code": "^1.5.0",
         "spryker/gift-card": "^1.14.0",
         "spryker/gift-card-balance": "^1.7.0",
-        "spryker/nopayment": "^4.3.0"
+        "spryker/nopayment": "^4.4.0"
     },
     "extra": {
         "branch-alias": {
-            "dev-master": "202610.x-dev"
+            "dev-master": "202612.x-dev"
         }
     },
     "suggest": {
